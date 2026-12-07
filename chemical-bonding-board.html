@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chemical Bonding Board</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#eef6fb;--card:#fff;--ink:#16224a;--teal:#087f83;--violet:#6a3fc4;--coral:#d63a4f;--gold:#ffd166;--line:#c9dbe8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1430;--card:#172044;--ink:#eef2ff;--teal:#4fd1c5;--violet:#b99cff;--coral:#ff7f8f;--line:#34406e;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1430;--card:#172044;--ink:#eef2ff;--teal:#4fd1c5;--violet:#b99cff;--coral:#ff7f8f;--line:#34406e;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif}
+header{background:linear-gradient(135deg,#16224a,#087f83 55%,#6a3fc4);color:#fff;text-align:center;padding:28px 16px 34px;clip-path:polygon(0 0,100% 0,100% 88%,50% 100%,0 88%)}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;line-height:1.15;margin:0 0 10px}
+h1{font-size:clamp(2.4rem,8vw,5rem);margin:8px 0}
+header p{margin:4px;font-size:1.15rem}
+.teacher{font:700 clamp(1.4rem,4vw,2rem) Fredoka,sans-serif;color:var(--gold)}
+main{max-width:1150px;margin:auto;padding:16px}
+section{margin:30px 0}
+h2{color:var(--teal);font-size:1.8rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.box{background:var(--card);border:2px solid var(--line);border-top:7px solid var(--teal);border-radius:16px;padding:16px}
+.box:nth-child(2){border-top-color:var(--violet)}.box:nth-child(3){border-top-color:var(--coral)}
+ul{padding-left:20px;margin:6px 0}
+.mols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,500px),1fr));gap:18px}
+.mol{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px}
+.mol h3{color:var(--violet);font-size:1.4rem}
+.pair{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pair>div{flex:1 1 220px;min-width:0;text-align:center;font-size:.85rem}
+svg,canvas{width:100%;height:230px;display:block}
+canvas{cursor:grab;touch-action:pan-y}
+pre{margin:6px 0;text-align:center;font:700 1.05rem/1.2 ui-monospace,monospace;color:var(--coral)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border:2px solid var(--teal);border-radius:14px;padding:10px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:16px}
+button{font:700 1rem Nunito,sans-serif;border:2px solid var(--violet);border-radius:10px;background:var(--card);color:var(--ink);padding:7px 14px;cursor:pointer}
+input[type=range]{flex:1;min-width:140px;accent-color:var(--violet)}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+td,th{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+th{color:var(--teal)}
+.q button{display:inline-block;margin:4px 4px 0 0}
+.right{background:#168a4a!important;color:#fff}.wrong{background:#b3293d!important;color:#fff}
+</style>
+</head>
+<body>
+<header>
+<div class="teacher">Teacher: Aasia Khawar</div>
+<p>IGCSE Chemistry 0620</p>
+<h1>Chemical Bonding</h1>
+<p>Dedicated to all curious minds ✨</p>
+</header>
+<main>
+<section>
+<h2>The building blocks</h2>
+<div class="grid">
+<div class="box"><h3>⚛️ Element</h3>One kind of atom: every atom has the same number of protons. It cannot be broken down by chemical methods.<br><b>Examples:</b> Fe, O₂, Cl₂</div>
+<div class="box"><h3>🔗 Compound</h3>Two or more elements <b>chemically combined</b> in fixed proportions, with new properties.<br><b>Example:</b> reactive sodium + toxic chlorine → table salt, NaCl</div>
+<div class="box"><h3>🧂 Mixture</h3>Substances together but <b>not chemically bonded</b>, in any amounts.<br><b>Examples:</b> air, salt water, iron + sulfur powder</div>
+</div>
+<p>🧲 A magnet pulls iron out of an iron and sulfur <b>mixture</b>. After heating, they form iron sulfide, a black <b>compound</b> that the magnet does not separate.</p>
+<table><tr><th>Compound</th><th>Mixture</th></tr><tr><td>A single substance with fixed composition</td><td>Two or more substances, composition can vary</td></tr><tr><td>Made by a chemical reaction</td><td>No chemical change when made</td></tr><tr><td>Separated only by chemical reactions</td><td>Separated by physical methods</td></tr></table>
+</section>
+
+<section>
+<h2>Covalent bonding: sharing is caring 🤝</h2>
+<div class="grid">
+<div class="box"><h3>What is it?</h3>A covalent bond is a <b>shared pair of electrons</b> between two atoms. Both nuclei attract the shared pair, which holds the atoms together. It joins non-metal atoms.</div>
+<div class="box"><h3>Why share?</h3>To get a noble gas arrangement. Hydrogen needs <b>2</b> outer electrons. C, N, O and Cl here need <b>8</b>.</div>
+<div class="box"><h3>How to draw it</h3><ul><li>Count each atom’s outer electrons.</li><li>Work out how many each needs.</li><li>Share 1 pair (single), 2 (double) or 3 (triple).</li><li>Add the leftover lone pairs, then check for 2 or 8.</li></ul></div>
+</div>
+</section>
+
+<section>
+<h2>Watch the bonds form</h2>
+<p>Only outer electrons are shown. ● dots, ✕ crosses and ○ rings show which atom each electron came from. Drag any 3D model to turn it.</p>
+<div class="bar"><button id="play">Pause</button><label for="t">Apart</label><input id="t" type="range" min="0" max="100" value="0" aria-label="Bonding progress"><span>Bonded</span></div>
+<div class="mols" id="mols"></div>
+<p>Bromine (Br₂) and iodine (I₂) bond just like Cl₂, with one single bond. Their molecules are larger because their atoms are bigger.</p>
+</section>
+
+<section>
+<h2>Properties of simple molecules</h2>
+<div class="grid">
+<div class="box"><h3>❄️ Low melting and boiling points</h3>The <b>forces between molecules are weak</b>, so little energy is needed to separate them. Many are gases or liquids at room temperature.</div>
+<div class="box"><h3>🔌 Poor electrical conductors</h3>There are <b>no ions or free electrons</b> to carry charge.</div>
+<div class="box"><h3>⚠️ Exam tip</h3>When water boils, the weak intermolecular forces are overcome. The strong covalent bonds inside each H₂O molecule <b>do not break</b>.</div>
+</div>
+</section>
+
+<section>
+<h2>Carbon’s wonder material: graphene 💎</h2>
+<p>Graphene is a single layer of graphite, isolated in 2004. It is very strong, light, flexible, almost transparent and conducts electricity. Diamond, graphite and fullerenes such as C₆₀ are other forms of carbon. Think: is graphite equally strong in all directions?</p>
+</section>
+
+<section>
+<h2>Now you apply it 🎯</h2>
+<div class="grid" id="quiz"></div>
+<h3 id="score" aria-live="polite"></h3>
+<p><b>Challenge:</b> draw dot-and-cross diagrams for phosphine (PH₃) and tetrachloromethane (CCl₄). Hint: compare them with NH₃ and CH₄.</p>
+</section>
+</main>
+<script>
+// element: [2D radius, lone pairs, colour, 3D size]
+const E={H:[30,0,'#e8edf5',.28],C:[48,0,'#394150',.42],N:[48,1,'#3157d5',.42],O:[48,2,'#e23b45',.42],Cl:[50,3,'#45b548',.5]};
+const T=Math.sqrt(1/3);
+const tet=[[0,1.1,0],[1.04,-.37,0],[-.52,-.37,.9],[-.52,-.37,-.9]];
+// atoms: [element, parent, angle, bond order, symbol]; p: 3D positions
+const M=[
+['Hydrogen, H₂',[['H',,,,'x'],['H',0,0,1,'o']],[[-.55,0,0],[.55,0,0]],'H−H','Each H shares 1 pair and now has 2 electrons.'],
+['Chlorine, Cl₂',[['Cl',,,,'o'],['Cl',0,0,1,'x']],[[-.7,0,0],[.7,0,0]],'Cl−Cl','Single bond. Each Cl has 3 lone pairs.'],
+['Oxygen, O₂',[['O',,,,'x'],['O',0,0,2,'o']],[[-.65,0,0],[.65,0,0]],'O=O','Double bond: 2 shared pairs.'],
+['Nitrogen, N₂',[['N',,,,'o'],['N',0,0,3,'x']],[[-.6,0,0],[.6,0,0]],'N≡N','Triple bond: 3 shared pairs.'],
+['Hydrogen chloride, HCl',[['Cl',,,,'o'],['H',0,180,1,'x']],[[.4,0,0],[-.8,0,0]],'H−Cl','One shared pair. Cl keeps 3 lone pairs.'],
+['Methane, CH₄',[['C',,,,'o'],...[270,0,90,180].map(a=>['H',0,a,1,'x'])],[[0,0,0],...tet],'    H\n    |\nH − C − H\n    |\n    H','4 single bonds. Tetrahedral shape.'],
+['Ammonia, NH₃',[['N',,,,'o'],...[0,90,180].map(a=>['H',0,a,1,'x'])],[[0,.25,0],...tet.slice(1)],'H − N − H\n    |\n    H','3 bonds and 1 lone pair. Pyramidal shape.'],
+['Water, H₂O',[['O',,,,'o'],['H',0,180,1,'x'],['H',0,90,1,'x']],[[0,.3,0],[-.87,-.37,0],[.87,-.37,0]],'H − O\n    |\n    H','2 bonds and 2 lone pairs. Bent shape.'],
+['Carbon dioxide, CO₂',[['C',,,,'o'],['O',0,180,2,'x'],['O',0,0,2,'x']],[[0,0,0],[-1.2,0,0],[1.2,0,0]],'O=C=O','2 double bonds. Linear shape.'],
+['Ethene, C₂H₄',[['C',,,,'o'],['C',0,0,2,'o'],['H',0,225,1,'x'],['H',0,135,1,'x'],['H',1,315,1,'x'],['H',1,45,1,'x']],[[-.65,0,0],[.65,0,0],[-1.25,.95,0],[-1.25,-.95,0],[1.25,.95,0],[1.25,-.95,0]],'H       H\n \\     /\n  C = C\n /     \\\nH       H','C=C double bond and 4 C−H bonds. Flat molecule.'],
+['Methanol, CH₃OH',[['C',,,,'o'],['O',0,0,1,'r'],['H',0,270,1,'x'],['H',0,180,1,'x'],['H',0,90,1,'x'],['H',1,0,1,'x']],[[-.5,0,0],[.75,-.3,0],[-.75,1.05,0],[-1.1,-.4,.85],[-1.1,-.4,-.85],[1.25,.55,0]],'    H\n    |\nH − C − O − H\n    |\n    H','5 single bonds. O has 2 lone pairs.']];
+
+const rad=d=>d*Math.PI/180;
+function build([name,atoms,p3,formula,note]){
+ const A=atoms.map(([el,par,ang,ord,sym])=>({el,par,ang,ord,sym,r:E[el][0],x:0,y:0,b:[]}));
+ const B=[];
+ A.forEach((a,i)=>{if(!i)return;const p=A[a.par],d=p.r+a.r-26;a.x=p.x+d*Math.cos(rad(a.ang));a.y=p.y+d*Math.sin(rad(a.ang));B.push([a.par,i,a.ord]);p.b.push(a.ang);a.b.push((a.ang+180)%360)});
+ const cx=A.reduce((s,a)=>s+a.x,0)/A.length,cy=A.reduce((s,a)=>s+a.y,0)/A.length;
+ A.forEach(a=>{a.x-=cx;a.y-=cy});
+ const el=[];
+ // lone pairs go into the widest gaps between bonds
+ A.forEach((a,i)=>{const s=[...a.b].sort((x,y)=>x-y);const g=s.map((v,k)=>({v,w:((s[(k+1)%s.length]-v+360)%360)||360,n:0}));
+  for(let n=0;n<E[a.el][1];n++)g.sort((x,y)=>y.w/(y.n+1)-x.w/(x.n+1))[0].n++;
+  g.forEach(q=>{for(let k=1;k<=q.n;k++){const m=q.v+q.w*k/(q.n+1);[-8,8].forEach(o=>el.push({i,a:m+o,s:a.sym}))}})});
+ B.forEach(([i,j,n])=>{const a=A[i],b=A[j],ang=b.ang,u=Math.cos(rad(ang)),v=Math.sin(rad(ang)),d=a.r+b.r-26,m=(a.r+d-b.r)/2;
+  for(let k=0;k<n*2;k++){const o=(k-(n*2-1)/2)*9.5,first=k%2==0,own=first?i:j;
+   el.push({i:own,a:(first?ang:ang+180)+o*1.2,s:A[own].sym,end:{i,dx:u*m-v*o,dy:v*m+u*o}})}});
+ const card=document.createElement('article');card.className='mol';
+ card.innerHTML=`<h3>${name}</h3><div class="pair"><div><svg role="img" aria-label="Dot-and-cross diagram of ${name}"></svg>Dot-and-cross</div><div><canvas role="img" aria-label="Rotating 3D model of ${name}"></canvas>3D model</div></div><pre>${formula}</pre><div>${note}</div>`;
+ mols.append(card);
+ const svg=card.querySelector('svg'),S=1.8;
+ const ext=f=>Math.max(...A.map(a=>Math.abs(a[f])*S+a.r))+8;
+ svg.setAttribute('viewBox',`${-ext('x')} ${-ext('y')} ${ext('x')*2} ${ext('y')*2}`);
+ const m={svg,A,B,el,cv:card.querySelector('canvas'),p3,rot:.5,tilt:.3};
+ let drag;m.cv.onpointerdown=e=>{drag=[e.clientX,e.clientY];m.cv.setPointerCapture(e.pointerId)};
+ m.cv.onpointermove=e=>{if(!drag)return;m.rot+=(e.clientX-drag[0])*.012;m.tilt+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];d3(m)};
+ m.cv.onpointerup=m.cv.onpointercancel=()=>drag=null;
+ return m;
+}
+function d2(m,t){
+ const k=1.8-.8*t,P=m.A.map(a=>[a.x*k,a.y*k]);
+ let h=m.A.map((a,i)=>`<circle cx="${P[i][0]}" cy="${P[i][1]}" r="${a.r}" fill="${E[a.el][2]}" fill-opacity=".14" stroke="currentColor" stroke-width="1.5"/><text x="${P[i][0]}" y="${P[i][1]+7}" text-anchor="middle" font-size="20" font-weight="700" fill="currentColor">${a.el}</text>`).join('');
+ for(const e of m.el){const a=m.A[e.i];let x=P[e.i][0]+a.r*Math.cos(rad(e.a)),y=P[e.i][1]+a.r*Math.sin(rad(e.a));
+  if(e.end){x+=(P[e.end.i][0]+e.end.dx-x)*t;y+=(P[e.end.i][1]+e.end.dy-y)*t}
+  h+=e.s=='x'?`<path d="M${x-4} ${y-4}l8 8m0-8l-8 8" stroke="var(--coral)" stroke-width="2.6"/>`:e.s=='o'?`<circle cx="${x}" cy="${y}" r="4.3" fill="var(--teal)"/>`:`<circle cx="${x}" cy="${y}" r="3.6" fill="none" stroke="var(--violet)" stroke-width="2.4"/>`}
+ m.svg.innerHTML=h;
+}
+function d3(m){
+ const c=m.cv,w=c.clientWidth,h=c.clientHeight,r=devicePixelRatio||1;if(!w)return;
+ c.width=w*r;c.height=h*r;const g=c.getContext('2d');g.scale(r,r);
+ const k=Math.min(w,h)/3.5,cr=Math.cos(m.rot),sr=Math.sin(m.rot),ct=Math.cos(m.tilt),st=Math.sin(m.tilt);
+ const P=m.p3.map(([x,y,z])=>{const X=x*cr+z*sr,Z=z*cr-x*sr,Y=y*ct-Z*st,D=y*st+Z*ct,f=5/(5-D);return[w/2+X*k*f,h/2-Y*k*f,D,f]});
+ const items=P.map((p,i)=>({z:p[2],f(){const el=m.A[i].el,R=E[el][3]*k*p[3],q=g.createRadialGradient(p[0]-R*.35,p[1]-R*.35,1,p[0],p[1],R);q.addColorStop(0,'#fff');q.addColorStop(.35,E[el][2]);q.addColorStop(1,el=='H'?'#8d9ab0':'#111a30');g.fillStyle=q;g.beginPath();g.arc(p[0],p[1],R,0,7);g.fill();g.fillStyle=el=='H'?'#16224a':'#fff';g.font='700 14px Nunito,sans-serif';g.textAlign='center';g.fillText(el,p[0],p[1]+5)}}));
+ m.B.forEach(([i,j,n])=>{const a=P[i],b=P[j],dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1;
+  items.push({z:(a[2]+b[2])/2-.01,f(){g.strokeStyle='#8996b3';g.lineWidth=6;for(let q=0;q<n;q++){const o=(q-(n-1)/2)*10,x=-dy/L*o,y=dx/L*o;g.beginPath();g.moveTo(a[0]+x,a[1]+y);g.lineTo(b[0]+x,b[1]+y);g.stroke()}}})});
+ items.sort((a,b)=>a.z-b.z).forEach(i=>i.f());
+}
+const list=M.map(build);
+let playing=!matchMedia('(prefers-reduced-motion: reduce)').matches,clock=0,last=0,val=playing?0:1;
+const label=()=>play.textContent=playing?'Pause':'Play';
+play.onclick=()=>{playing=!playing;label()};
+t.oninput=()=>{playing=false;label();val=t.value/100;list.forEach(m=>d2(m,val))};
+function tick(now){
+ const dt=Math.min(now-last,50);last=now;
+ if(playing){clock+=dt/1000;const c=clock%7,s=c<1?0:c<3?(c-1)/2:c<6?1:7-c;val=s*s*(3-2*s);t.value=val*100;list.forEach(m=>{const b=m.svg.getBoundingClientRect();if(b.bottom>0&&b.top<innerHeight){d2(m,val);m.rot+=dt*.0006;d3(m)}})}
+ requestAnimationFrame(tick);
+}
+const all=()=>list.forEach(m=>{d2(m,val);d3(m)});
+t.value=val*100;label();all();addEventListener('resize',all);requestAnimationFrame(tick);
+
+const Q=[
+['What do all atoms of one element share?',['Mass number','Proton number','Neutron number'],1,'The proton number defines the element.'],
+['How many electrons are shared in total in all the bonds of CH₄?',['4','8','10'],1,'4 bonds × 2 electrons = 8.'],
+['Which molecule has a triple bond?',['O₂','CO₂','N₂'],2,'Each N needs 3 more electrons.'],
+['How many lone pairs are on the O atom in water?',['2','1','4'],0,'6 outer electrons, 2 used in bonds, 4 left = 2 pairs.'],
+['Why does methane have a low boiling point?',['Weak covalent bonds','Weak forces between molecules','Free electrons'],1,'Only the intermolecular forces are overcome.'],
+['Salt dissolved in water is a…',['compound','element','mixture'],2,'Its amounts can vary and it can be separated physically.']];
+let score=0,done=0;
+Q.forEach(([q,o,a,why])=>{const d=document.createElement('div');d.className='box q';d.innerHTML=`<b>${q}</b><br>`;const p=document.createElement('p');p.setAttribute('aria-live','polite');
+ o.forEach((x,i)=>{const b=document.createElement('button');b.textContent=x;b.onclick=()=>{b.classList.add(i==a?'right':'wrong');d.querySelectorAll('button').forEach((n,k)=>{n.disabled=true;if(k==a)n.classList.add('right')});p.textContent=(i==a?'✅ Correct. ':'❌ Not quite. ')+why;score+=i==a;done++;document.getElementById('score').textContent=`Score: ${score} / ${done}`};d.append(b)});
+ d.append(p);quiz.append(d)});
+</script>
+</body>
+</html>
